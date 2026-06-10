@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Paz - Bolivia</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <h1>EDGAR ALAN TAMBO CHOQUE</h1>
+    </div>
+
+    <!-- IMAGEN -->
+    <div class="imagen">
+         <img src="../img/lapaz.jpg" alt="Ciudad de La Paz">
+    </div>
+
+    <!-- CONTENIDO -->
+   <h2>Danzas de La Paz</h2>
+
+<p>
+    La Paz cuenta con danzas tradicionales que forman parte de la cultura
+    boliviana y son presentadas en diversas festividades.
+</p>
+
+<form id="formDanza">
+    <label>Seleccione su danza favorita:</label>
+
+    <select id="danza">
+        <option value="">Seleccione</option>
+        <option value="Morenada">Morenada</option>
+        <option value="Caporales">Caporales</option>
+        <option value="Diablada">Diablada</option>
+        <option value="Tobas">Tobas</option>
+    </select>
+
+    <button type="button" onclick="mostrarDanza()">
+        Mostrar Información
+    </button>
+</form>
+
+<p id="resultado"></p>
+    <!-- MENÚ -->
+   <div class="menu">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
+        <li><a href="platos.html">Platos Típicos</a></li>
+        <li><strong>Danzas</strong></li>
+    </ul>
+</div>
+
+</body>
+</html>
